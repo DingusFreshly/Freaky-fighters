@@ -14,6 +14,10 @@ config/name="Freaky fighters"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[dotnet]
+
+project/assembly_name="Freaky fighters"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
