@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b6x4w5x36kvp5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gv5m4"]
+size = Vector2(1161, 55)
+
+[sub_resource type="Gradient" id="Gradient_gv5m4"]
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_f3sb7"]
+gradient = SubResource("Gradient_gv5m4")
+
+[node name="World" type="Node2D" unique_id=526129458]
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=263744062]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1654522077]
+position = Vector2(571.5, 592)
+shape = SubResource("RectangleShape2D_gv5m4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Floor" unique_id=1105003376]
+position = Vector2(577.12494, 600)
+scale = Vector2(4.491211, 74.5)
+texture = SubResource("GradientTexture1D_f3sb7")
